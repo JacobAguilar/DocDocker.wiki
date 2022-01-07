@@ -13,6 +13,7 @@ tener en cuenta que **loop** es la imagen que se va a crear al hacer el build.
 ###  Run de imagen
 `docker run -d --name looper loop`
 **looper** es el nombre del contenedor que se creará y **loop** el nombre de la imagen.
+-d es **detached** y es para correr en backgroud.
 
 ###  Detener un contenedor usando stop
 stop envia una señal de **SIGTERM** para terminar el proceso principal del contenedor
