@@ -24,6 +24,9 @@ stop envia una señal de **SIGTERM** para terminar el proceso principal del cont
 `docker ps`
 
 ### Ver conenedores activos e inactivos
+`docker ps -a`
+
+### Ver ultimo conenedores ejecutado
 `docker ps -l`
 
 ### Acceder al bash de un contenedor en ejecucion
